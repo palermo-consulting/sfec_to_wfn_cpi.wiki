@@ -2,4 +2,5 @@
 ## Contents
 
 1. [Delta Transmission Query Request](Delta-Transmission-Query-Request)
+2. [Delta Transmission Query Response](Delta-Transmission-Query-Repsonse)
 
