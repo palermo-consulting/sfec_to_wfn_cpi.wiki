@@ -76,3 +76,7 @@ Highlighted fields are:
 - The action code for the not effectLve-dated person segment, which is not changed. Therefore, it is set to NO CHANGE.
 - The action code for the effectLve-dated personal information segment, which is set to CHANGE because of the change in marital status from single (S) to married (M).
 - The marital status showing the new value (M) and the previous value (S).
+
+
+
+[<<Previous](Delta-Transmission-Query-Response)

@@ -34,6 +34,8 @@ The action codes are applied to effective-dated segments (like `personal_informa
 
  
 
+[<<Previous](Delta-Transmission-Query-Response)
+
 
 
 

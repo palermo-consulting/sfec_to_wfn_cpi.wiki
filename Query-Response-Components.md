@@ -26,3 +26,7 @@ As an example:
 ```
 
 The `Compound Employee` API returns employees (persons with employment) only. Persons without employment are excluded from extraction and not returned. This means that technical users (admin users) and employee dependents are not returned as `sfobject` by the API. But dependents are considered as a subelement of employees.
+
+
+
+[<<Previous](Delta-Transmission-Query-Response)

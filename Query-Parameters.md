@@ -32,3 +32,6 @@ FROM CompoundEmployee
 ```
 
 Note that the ***Where*** clause is dynamically generated in the Groovy Script named **WhereClauseBuilder**.  Inside the Groovy script is where the `last_modified_on`, `fromDate`, and `toDate` values are set.
+
+[<<Previous](Delta-Transmission-Query-Request)
+

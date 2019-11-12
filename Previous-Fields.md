@@ -44,3 +44,7 @@ Three data constellations are possible leading to three different types of Compo
   ```
 
   The context of this would be a DELETE.
+
+
+
+[<<Previous](Delta-Transmission-Query-Response)
