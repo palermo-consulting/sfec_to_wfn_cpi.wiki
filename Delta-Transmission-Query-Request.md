@@ -2,7 +2,7 @@
 
 ## Contents
 
-1. [Select Items](Select-Items.md)
-2. [Where Expresssion](Where-Expression.md)
-3. [Query Parameters](Query-Parameters.md)
+1. [Select Items](Select-Items)
+2. [Where Expresssion](Where-Expression)
+3. [Query Parameters](Query-Parameters)
 
