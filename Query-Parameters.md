@@ -20,4 +20,4 @@ The query parameter `queryMode` and value `delta` needs to be passed to run the 
 
 Be reminded that we use the XML notation, but this is not required in the CPI adapter, where the parameter name/value pair is entered into the Parameters text box as name=value, such as in the example below:
 
-![](img\compoundemployee_parameters.png)
+![](compoundemployee_parameters.png)
